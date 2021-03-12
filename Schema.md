@@ -38,6 +38,12 @@ Songs
 | title  | string    |
 | artist | string    |
 | length | string    |
+| genre  | string    |
+
+* a song belongs to an artist
+* a song belongs to an album
+* a song belongs to a playlist
+* a song has many likes
 
 ----
 Artists
@@ -45,4 +51,31 @@ Artists
 |----------|-----------|
 | song_id  | integer   |
 | album_id | integer   |
+
+* Artists have many songs
+* Artists have many albums
+
+----
+Albums
+| name:    | data type |
+|----------|-----------|
+| song_id  | integer   |
+| artist_id| integer   |
+
+* Album has many songs
+* Album belongs to an artist
+
+----
+Playlists
+| name:  | data type |
+|--------|-----------|
+| song_id| string    |
+| title  | string    |
+| creator| string    |
+| genre  | string    |
+
+* creator is a foreign key to User's user_id
+* Playlist belongs to a user
+* Playlists have many songs
+* Playlists have many likes
 
