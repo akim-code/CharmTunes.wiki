@@ -1,18 +1,33 @@
-* Hosting on Heroku
+1. Hosting on Heroku
 
-* User Authentication
-1. Users can sign in or out, or sign up if desired
-2. Users will have minimal access to features if not signed in
-3. Users have access to most features upon successful login (save, add, and like playlists, add and like songs)
-4. Users with a premium status will have access to more features (no playlist limit, custom premium badge)
+2. User Authentication
+* Users can sign in or out, or sign up if desired
+* Users will have minimal access to features if not signed in
+* Users have access to most features upon successful login (save, add, and like playlists, add and like songs)
+* Users with a premium status will have access to more features (no playlist limit, custom premium badge)
 
-* Dashboard
-1. Displays all playlists
+3. Dashboard
+* Displays all playlists
+* Shows playlists in order of recently listened to
+* Recommends playlists
+* Has buttons to navigate toward Liked songs or Liked Playlists
 
-* Playlists
-1. Created by users
-2. Users can share playlists
-3. Creator of playlist can add or remove songs
+4. Playlists
+* Created by users
+* Users can share playlists
+* Creator of playlist can add or remove songs
 
-* Likes
-1. Users can view their liked songs or playlists
+5. Likes
+* Users can like songs or playlists
+* Liked songs and Liked Playlists will be stored for the User
+* Liked songs will be separately displayed
+* Liked playlists will be separately displayed
+
+6. Music Player
+* Will be able to pause/play
+* Music progress bar depending on song length
+* Next/Previous song buttons
+* Scrubbing for the progress bar
+
+Bonus
+* Friends can listen together at same progress of each song simultaneously
