@@ -11,6 +11,7 @@
 * Shows playlists in order of recently listened to
 * Recommends playlists
 * Has buttons to navigate toward Liked songs or Liked Playlists
+* Search page will display genres for users to click. They will then show recommended playlists
 
 4. Playlists
 * Created by users
@@ -31,3 +32,4 @@
 
 Bonus
 * Friends can listen together at same progress of each song simultaneously
+* Search bar will have a slight delay on making requests to display results of songs or artists
