@@ -1,6 +1,6 @@
 * Hosting on Heroku
 
-* Account Details
+* User Authentication
 1. Users can sign in or out, or sign up if desired
 2. Users will have minimal access to features if not signed in
 3. Users have access to most features upon successful login (save, add, and like playlists, add and like songs)
