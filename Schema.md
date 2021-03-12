@@ -7,9 +7,17 @@ Users
 | username          | string    |
 | password_digest   | string    |
 | session_token     | string    |
-| date_of_birth     | string    |
+| date_of_birth     | dateTime  |
 | country_or_region | string    |
 | plan              | string    |
+
+* email - unique and indexed
+* plan - inclusion ["free", "premium"]
+
+* User has many liked songs
+* User has many liked playlists
+* User has many playlists
+
 
 Likes
 | name:       | data type |
@@ -25,6 +33,7 @@ Songs
 | title  | string    |
 | artist | string    |
 | length | string    |
+
 
 Artists
 | name:    | data type |
