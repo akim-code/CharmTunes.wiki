@@ -10,6 +10,7 @@ Users
 | date_of_birth     | dateTime  |
 | country_or_region | string    |
 | plan              | string    |
+
 --
 * email - unique and indexed
 * plan - inclusion ["free", "premium"]
@@ -25,6 +26,7 @@ Likes
 | playlist_id | integer   |
 | song_id     | integer   |
 | user_id     | integer   |
+
 --
 * User cannot like a song or playlist more than once
 * likes belongs to a song
