@@ -61,6 +61,7 @@ Albums
 |----------|-----------|
 | song_id  | integer   |
 | artist_id| integer   |
+| artwork  | string    |
 
 * Album has many songs
 * Album belongs to an artist
