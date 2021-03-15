@@ -13,6 +13,8 @@ Users
 | plan              | string    |
 
 * email - unique and indexed
+* username - unique and indexed
+* profile - not null and indexed
 * plan - inclusion ["free", "premium"]
 ----
 * User has many liked songs
