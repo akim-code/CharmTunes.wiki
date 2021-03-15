@@ -5,6 +5,7 @@ Users
 |-------------------|-----------|
 | email             | string    |
 | username          | string    |
+| profile           | string    |
 | password_digest   | string    |
 | session_token     | string    |
 | date_of_birth     | dateTime  |
