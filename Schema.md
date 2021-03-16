@@ -10,12 +10,11 @@ Users
 | session_token     | string    |
 | date_of_birth     | datetime  |
 | country_or_region | string    |
-| plan              | string    |
+
 
 * email - unique and indexed
 * username - unique and indexed
 * profile - not null and indexed
-* plan - inclusion ["free", "premium"]
 ----
 * User has many liked songs
 * User has many liked playlists
