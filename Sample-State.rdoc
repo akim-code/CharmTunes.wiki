@@ -25,7 +25,12 @@
         album: "MAP OF THE SOUL : 7",
         artist: "BTS",
       }
+      playlists: {
+        songId: 4,
+        songId: 3,
+      }
     },
+
     users: {
       10: {
         id: 10,
