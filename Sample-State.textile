@@ -33,9 +33,9 @@
       }
     },
   },
-  `errors: {`
-    `login: ["Incorrect username or password."],`
-  `},`
-  `session: { currentUserId: 40 }`
-`}`
+  errors: {
+    login: ["Incorrect username or password."],
+  },
+  session: { currentUserId: 40 }`
+}
 
