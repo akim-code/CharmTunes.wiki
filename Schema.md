@@ -8,7 +8,7 @@ Users
 | profile_name      | string    |
 | password_digest   | string    |
 | session_token     | string    |
-| date_of_birth     | dateTime  |
+| date_of_birth     | datetime  |
 | country_or_region | string    |
 | plan              | string    |
 
