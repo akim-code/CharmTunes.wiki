@@ -16,8 +16,15 @@ songs
     PATCH /api/songs/:id
     DELETE /api/songs/:id
 
+playlists
+
+    GET /api/playlists
+    GET /api/playlists/:id
+    POST /api/playlists
+    PATCH /api/playlists/:id
+    DELETE /api/playlists/:id
+
 likes
 
     POST /api/likes
-    DELETE /api/likes/:songid
-    DELETE /api/likes/:playlistid
+    DELETE /api/likes/:like_id
