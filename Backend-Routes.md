@@ -9,6 +9,7 @@ session
     DELETE /api/session
 
 songs
+
     GET /api/songs
     GET /api/songs/:id
     POST /api/songs
@@ -16,6 +17,7 @@ songs
     DELETE /api/songs/:id
 
 likes
+
     POST /api/likes
     DELETE /api/likes/:songid
     DELETE /api/likes/:playlistid
