@@ -1,9 +1,12 @@
 
     /
         Dashboard
-        SongComponent
-        PlaylistComponent
-        AlbumComponent
+        Sidebar
+        SearchBar
+        MusicPlayer 
+        SongComponent - displays songs
+        PlaylistComponent - displays playlists
+        AlbumComponent - displays albums
     /login
         SessionForm
     /signup
