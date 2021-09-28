@@ -12,6 +12,9 @@
     /signup
         SessionForm
 
+    /playlists
+        PlaylistForm - create playlist and edit title, description, upload artwork.
+
     /collection/tracks
          likedSongs
 
